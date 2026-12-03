@@ -1,0 +1,11 @@
+@echo off
+
+echo ==============================
+echo Starting Jenkins Build
+echo ==============================
+
+call build.bat
+
+echo ==============================
+echo Build Process Completed
+echo ==============================
