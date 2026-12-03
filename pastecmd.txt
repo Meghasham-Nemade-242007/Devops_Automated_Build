@@ -4,7 +4,7 @@ echo ==============================
 echo Starting Jenkins Build
 echo ==============================
 
-call build.bat
+call build.bat || exit /b 1
 
 echo ==============================
 echo Build Process Completed
